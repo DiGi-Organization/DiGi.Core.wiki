@@ -10,10 +10,5 @@ The foundational model and utility suite of the entire DiGi ecosystem. It define
 * **GIS & Data:** [DiGi.GIS](https://github.com/ZiolkowskiJakub/DiGi.GIS/wiki) | [DiGi.OSM](https://github.com/ZiolkowskiJakub/DiGi.OSM/wiki) | [DiGi.BDOT10k](https://github.com/ZiolkowskiJakub/DiGi.BDOT10k/wiki)
 * **Simulation:** [DiGi.Analytical](https://github.com/ZiolkowskiJakub/DiGi.Analytical/wiki) | [DiGi.Solar](https://github.com/ZiolkowskiJakub/DiGi.Solar/wiki) | [DiGi.Tas](https://github.com/ZiolkowskiJakub/DiGi.Tas/wiki)
 
----
-
-## 📊 Reference
-* [Benchmark](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki/Benchmark) — reproducible performance comparisons across the DiGi ecosystem.
-
 *Part of the DiGi software suite for BIM and CAD integrations.*
 
