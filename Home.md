@@ -1,5 +1,3 @@
-# DiGi.Core Wiki
-
 The foundational model and utility suite of the entire DiGi ecosystem. It defines basic domain models (DiGi.Core), GDI+ drawing visualization primitives (DiGi.Core.Drawing), file system watchers and archive formats (DiGi.Core.IO), parameter definition binders for BIM integrations (DiGi.Core.Parameter), and graph relationship clusters (DiGi.Core.Relation).
 
 * **Target Framework:** `netstandard2.0`
